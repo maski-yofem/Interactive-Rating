@@ -22,4 +22,9 @@
         font-size: 2.5rem;
     }
 
+    #rate-selected{
+        padding-left: 1.5rem;
+        width: 55%;
+    }
+
 }
