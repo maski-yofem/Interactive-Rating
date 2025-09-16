@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/variables.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+    <link rel="shortcut icon" href="./src/images/favicon-32x32.png" type="image/x-icon">
+
+    <title>Interative Rating Component</title>
+</head>
+<body>
+    <main >
+        <!-- Rating state start -->
+        <section class="rating-section">
+
+            <img src="./src/images/icon-star.svg" alt="Icone de uma estrela laranja" class="star">
+            <h1 class="title">How did we do?</h1>
+
+            <p class="txt"> Please let us know how we did with your support request. All feedback is appreciated 
+                to help us improve our offering!
+            </p>
+
+            <ul class="rate">
+                <li class="rate-lvl">1</li>
+                <li class="rate-lvl">2</li>
+                <li class="rate-lvl">3</li>
+                <li class="rate-lvl">4</li>
+                <li class="rate-lvl">5</li>
+            </ul>
+
+            <button class="btn-submit">
+                SUBMIT
+            </button>
+
+        </section>
+        <!-- Rating state end -->
+
+        <!-- Thank you state start -->
+        <section class="thanks-section thanks-off">
+            <div class="thanks-image">
+                <img src="./src/images/illustration-thank-you.svg" alt="Illustration with 'Thank You' message" >
+            </div>
+            <p id="rate-selected"></p>
+            <div>
+                <h2 class="thanks-message">Thank you!</h2>
+            </div>
+
+            <div class="txt-thanks">
+                <p>We appreciate you taking the time to give a rating. If you ever need more support, 
+                    don’t hesitate to get in touch!
+                </p>
+            </div>
+
+        </section>
+        <!-- Thank you state end -->
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

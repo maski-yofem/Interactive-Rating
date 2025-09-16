@@ -1,0 +1,25 @@
+@media (max-width: 530px){
+  .rating-section{
+        height: 70rem;
+        width: 30rem;
+    }
+
+    .txt{
+        font-weight: 500;
+        font-size: 3rem;
+    }
+
+    
+    .rate-lvl{
+        height: 4rem;
+        width: 4rem;
+        padding: 1.2rem 1rem 1rem 1.5rem;
+        font-size: 2em;
+    }
+
+    .btn-submit{
+        width: 100%;
+        font-size: 2.5rem;
+    }
+
+}
